@@ -1,6 +1,6 @@
-# Oregon Cooler Wiki
+# Oregon-Cooler Wiki
 
-## Welcome to the oregon-cooler wiki! In this wiki you will find scientific articles related to the Oregon-Cooler.
+Welcome to the oregon-cooler wiki! In this wiki you will find research articles related to the Oregon-Cooler.
 
 # Documents
 
@@ -9,4 +9,3 @@
 ## License
 
 Copyright 2019 (C) [Cale McCollough](https://calemccollough.github.io); all rights reserved (R).
-
