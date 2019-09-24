@@ -28,7 +28,7 @@ Copyright 2019 (C) [Cale McCollough](https://calemccollough.github.io); all righ
 
 Consult your personal license for permissions and restrictions.
 
-## [1] Overview
+## Overview
 
 This document is an open-source research innovation in the works created live in a Wiki for all to see, warts and all. The innovation described in this research article is called the Oregon-Cooler, and it began in 2015 as a water desalination machine utilizing different biomimicry processes, but over the years grew to become a Heating, Ventilation, and Air Conditioning (HVAC) system.
 
@@ -62,13 +62,13 @@ This section is where you introduce your innovation. It helps to give it a cool 
 
 ### Benchmarks
 
-Here is where were the rubber actually meets the road and you prove you have a substantial innovation. It's easy to think you're optimizations will hold when the system works together, but often times you will neglect something that either mitigates your optimization or the optimization was pennywise and pound foolish. If you would like to learn how to benchmark software, please see this article: [https://github.com/kabuki-starship/kabuki-toolkit/wiki/Benchmarking-Software-in-C-Plus-Plus](https://github.com/kabuki-starship/kabuki-toolkit/wiki/Benchmarking-Software-in-C-Plus-Plus)
+Here is where were the rubber actually meets the road and you prove you have a substantial innovation. It's easy to think you're optimizations will hold when the system works together, but oftentimes you will neglect something that either mitigates your optimization or the optimization was pennywise and pound foolish. If you would like to learn how to benchmark software, please see this article: [https://github.com/kabuki-starship/kabuki-toolkit/wiki/Benchmarking-Software-in-C-Plus-Plus](https://github.com/kabuki-starship/kabuki-toolkit/wiki/Benchmarking-Software-in-C-Plus-Plus)
 
 ---
 
 ## Conclusion
 
-This section is where you recapitulate the problems with the prior State of the Art, clarify your innovation, summarize your benchmarks, and draw your conclusion that shows people why they care about your innovation. Drawing a conclusion is like drawing a picture, you first sketch the outline as fast and neat as possible, then you fill in the drawing with the most important details first, followed by displaying the symbols that refer to your optimizations (like Lemas, algorithms, names of drawings, names of techniques, etc), followed by quickly brushing over the background before you lose their attention, and finally the follow through where you show them why they care and now just why your numbers look good.
+This section is where you recapitulate the problems with the prior State of the Art, clarify your innovation, summarize your benchmarks, and draw your conclusion that shows people why they care about your innovation. Drawing a conclusion is like drawing a picture, you first sketch the outline as fast and neat as possible, then you fill in the drawing with the most important details first, followed by displaying the symbols that refer to your optimizations (like Lemas, algorithms, names of drawings, names of techniques, etc), followed by quickly brushing over the background before you lose their attention, and finally the follow-through where you show them why they care and now just why your numbers look good.
 
 ## Future Research
 
@@ -76,13 +76,8 @@ Here is where you talk about the future research you intend to do based on this 
 
 ### Feedback
 
-Here is your chance to get the feedback you want. This is an open-source research paper and it would the community if we could get some input. If you could please take a moment to pontificate upon the following question and submit your feedback to Your Name at [your@email.org](mailto:your@email.org).
-
-#### What is Question A?
-
-What is a question that would help you leapfrog your competition?
+If you have any feedback, please submit issues in the form of an Issue ticket to the Oregon-Cooler GitHub repository located at <https://github.com/kabuki-starship/oregon-cooler>.
 
 #### Research Funding Needs
 
-Shameless pays off in the research world. You may want to add a Paypal button, this one is fake. #FundOpenSource
-![Fake Paypal Button](https://github.com/kabuki-starship/kabuki-toolkit/wiki/fake_paypal_donate_button.png)
+Kabuki Starship is a mostly open-source organization in need of contributions. If you would like to contribute to the Oregon-Cooler project, please donate to Kabuki Starship using the PayPal donate button below:
