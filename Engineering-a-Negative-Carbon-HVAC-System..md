@@ -8,7 +8,7 @@
 
 ## Content Table
 
-1. [License](#license
+1. [License](#license)
 1. [Overview](#overview)
     1. [State of the Art](#state-of-the-art)
 1. [Prior Art Improvements](#prior-art-improvements)
