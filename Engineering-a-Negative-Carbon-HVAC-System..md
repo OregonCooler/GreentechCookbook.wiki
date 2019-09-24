@@ -3,7 +3,8 @@
 ***Creating a negative-carbon footprint Heating, Ventilation, and Air Conditioning system using biomimicry and recycled components.***
 
 **Author:** *Cale McCollough* **Updated:** *2019/09/23@06:37PM USA-WST*
-```
+
+---
 
 ## Content Table
 
