@@ -1,10 +1,10 @@
 # Oregon-Cooler Wiki
 
-Welcome to the oregon-cooler wiki! In this wiki you will find research articles related to the Oregon-Cooler.
+This Wiki research and articles related to the Oregon-Cooler.
 
-# Open-source Research papers
+# Open-source Research Papers
 
-* [Engineering a Better Air Conditioner](./engineering_a_better_air_conditioner.md)
+* [Engineering a Better Air Conditioner](./Engineering-a-Negative-Carbon-HVAC-System.md)
 
 ## License
 
