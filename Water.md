@@ -6,7 +6,7 @@ This page contains research about water.
 
 ### Light
 
-#### Refraction
+#### Refraction Index
 
 [Source: Engineering Toolbox](https://www.engineeringtoolbox.com/refractive-index-d_1264.html)
 
