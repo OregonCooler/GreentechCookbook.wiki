@@ -42,15 +42,13 @@ Homes today are mostly heated by fossil fuels, electricity, and natural means. N
 
 ## Prior Art Improvements
 
-The is the section where you hammer out all your individual improvements that constitute your innovation, including supporting calculations, algorithms, designs, benchmarks, etc before compiling them into the innovation. Make sure you are not pennywise and pound foolish here, it's human nature to use crude estimations that don't pan out upon inspection. Don't be afraid to say something that is incorrect because most people are so if you're not then there is a good chance you can get a peer review where someone will just give you the information you seek. Remember to look for the big things first, and don't neglect the small things because you might be able to switch the orders of things to innovate, but it won't help you to save money pinching pennies on a pound unless you're doing it in a loop.
+### Cool Road
 
-### Improvement 1
-
-You can start your improvements by using a bulleted list then change them to headers and fill in the sections.
+An air conditioner or refrigerator can be used by putting very large diameter pistons in the road with springs pushing the piston up that move up and down, compressing a refrigerant. Pipes under the road are connected to buildings nearby supplying the building with both hot and cold air that can be used for heating, cooling, and refrigeration.
 
 #### Benchmark
 
-This is where you test the rubber before it meets the road and you either do your due diligence and innovate or belly flop in front of everyone who now either thinks your lazy or a wingnut.
+This is a stub.
 
 ### Improvement N
 
@@ -58,11 +56,11 @@ This is where you test the rubber before it meets the road and you either do you
 
 ## Innovation
 
-This section is where you introduce your innovation. It helps to give it a cool **SHORT** name for the purposes of being able to communicate with people. The shorter then name and more phenetic it is the better chance it has to spread simply because it's easier to remember and search for it.
+This is a stub.
 
 ### Benchmarks
 
-Here is where were the rubber actually meets the road and you prove you have a substantial innovation. It's easy to think you're optimizations will hold when the system works together, but oftentimes you will neglect something that either mitigates your optimization or the optimization was pennywise and pound foolish. If you would like to learn how to benchmark software, please see this article: [https://github.com/kabuki-starship/kabuki-toolkit/wiki/Benchmarking-Software-in-C-Plus-Plus](https://github.com/kabuki-starship/kabuki-toolkit/wiki/Benchmarking-Software-in-C-Plus-Plus)
+This is a stub.
 
 ---
 
