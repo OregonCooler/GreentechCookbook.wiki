@@ -1,6 +1,6 @@
-# Engineering a Negative-Carbon HVAC
+# Engineering a Greener HVAC System
 
-***Creating a negative-carbon footprint Heating, Ventilation, and Air Conditioning system using biomimicry and recycled components.***
+***Creating a greener Heating, Ventilation, and Air Conditioning system using biomimicry and recycled components.***
 
 **Author:** *Cale McCollough*
 
