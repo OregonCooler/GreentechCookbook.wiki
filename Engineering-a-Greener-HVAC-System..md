@@ -1,6 +1,6 @@
 # Engineering a Greener HVAC System
 
-***Creating a greener Heating, Ventilation, and Air Conditioning system using biomimicry and recycled components.***
+***Creating a greener Heating, Ventilation, and Air Conditioning system and water heater using biomimicry and green materials.***
 
 **Author:** *Cale McCollough*
 
