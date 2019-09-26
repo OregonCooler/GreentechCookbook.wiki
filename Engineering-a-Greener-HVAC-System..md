@@ -12,7 +12,7 @@
 1. [Overview](#overview)
     1. [State of the Art](#state-of-the-art)
 1. [Prior Art Improvements](#prior-art-improvements)
-   1. [Improvement 1](#improvement-1)
+   1. [Turning a Road into a Compressor](#turning-a-road-into-a-compressor)
    1. [Improvement N](#improvement-n)
 1. [Innovation](#innovation)
    1. [Benchmarks](#benchmarks)
@@ -42,7 +42,7 @@ Homes today are mostly heated by fossil fuels, electricity, and natural means. N
 
 ## Prior Art Improvements
 
-### Cool Road
+### Turning a Road into a Compressor
 
 An air conditioner or refrigerator can be used by putting very large diameter pistons in the road with springs pushing the piston up that move up and down, compressing a refrigerant. Pipes under the road are connected to buildings nearby supplying the building with both hot and cold air that can be used for heating, cooling, and refrigeration.
 
