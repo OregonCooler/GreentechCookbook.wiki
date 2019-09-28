@@ -1,13 +1,13 @@
 # Research Articles
 
-* [Engineering a Greener HVAC System](./Engineering-a-Green-HVAC-System.md)
+* [Engineering a Greener HVAC System](https://github.com/kabuki-starship/oregon-cooler/wiki/Engineering-a-Green-HVAC-System.md)
 
 ## Research
 
-* [Air Conditioning](./Air-Conditioning.md)
-* [CO2](./CO2.md)
-* [Heating](./Heating.md)
-* [Solar Tracking](./Solar-Tracking.md)
-* [Steel](./Steel.md)
-* [Ventilation](./Ventilation.md)
-* [Water](./Water.md)
+* [Air Conditioning](https://github.com/kabuki-starship/oregon-cooler/wiki/Air-Conditioning)
+* [CO2](https://github.com/kabuki-starship/oregon-cooler/wiki/CO2)
+* [Heating](https://github.com/kabuki-starship/oregon-cooler/wiki/Heating)
+* [Solar Tracking](https://github.com/kabuki-starship/oregon-cooler/wiki/Solar-Tracking)
+* [Steel](https://github.com/kabuki-starship/oregon-cooler/wiki/Steel)
+* [Ventilation](https://github.com/kabuki-starship/oregon-cooler/wiki/Ventilation)
+* [Water](https://github.com/kabuki-starship/oregon-cooler/wiki/Water)
