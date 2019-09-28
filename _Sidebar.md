@@ -1,6 +1,6 @@
 # Research Articles
 
-* [Engineering a Greener HVAC System](https://github.com/kabuki-starship/oregon-cooler/wiki/Engineering-a-Greener-HVAC-System.md)
+* [Engineering a Greener HVAC System](https://github.com/kabuki-starship/oregon-cooler/wiki/Engineering-a-Greener-HVAC-System)
 
 ## Research
 
