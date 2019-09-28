@@ -1,6 +1,6 @@
 # Oregon-Cooler Wiki
 
-This Wiki research and articles related to the Oregon-Cooler and you can find the links in the sidebar. The best place to start learning is by reading [Engineering a Better Air Conditioner](https://github.com/kabuki-starship/oregon-cooler/Engineering-a-Greener-Carbon-HVAC-System).
+This Wiki research and articles related to the Oregon-Cooler and you can find the links in the sidebar. The best place to start learning is by reading [Engineering a Greener HVAC System](https://github.com/kabuki-starship/oregon-cooler/Engineering-a-Greener-Carbon-HVAC-System).
 
 ## License
 
