@@ -4,10 +4,10 @@
 
 ## Research
 
-* [Air Conditioning](./Air-Conditioning)
-* [CO2](./Air-Conditioning)
-* [Heating](./Air-Conditioning)
-* [Solar Tracking](./Air-Conditioning)
-* [Steel](./Air-Conditioning)
-* [Ventilation](./Air-Conditioning)
-* [Water](./Air-Conditioning)
+* [Air Conditioning](./Air-Conditioning.md)
+* [CO2](./CO2.md)
+* [Heating](./Heating.md)
+* [Solar Tracking](./Solar-Tracking.md)
+* [Steel](./Steel.md)
+* [Ventilation](./Ventilation.md)
+* [Water](./Water.md)
