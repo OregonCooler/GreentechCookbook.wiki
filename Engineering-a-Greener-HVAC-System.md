@@ -50,7 +50,13 @@ An air conditioner or refrigerator can be used by putting very large diameter pi
 
 This is a stub.
 
-### Improvement N
+### Insulating your windows with an outdoor pet house
+
+Way too many people are lazy about insulating their windows in the wintertime, they want to keep their blinds open in the summer for natural light. One method to insulate sun-facing windows is to attach an outdoor greenhouse to the side of the home and use thick reusable clear plastic window liners. A table with 4 straight legs on each corner can be used to put plants on, and wood boards can be attached to the side to create a pet house for your dog, cat, rodents, etc, which also will increase the temperature of the greenhouse area. The plastic liner for the window can also be thermally coupled to the pet house so that any heat that leaks from the windows will provide your beloved ones with heat, or in the summer if you have AC then it will cool the pet house and thermal connection the ground can be swapped from cool to heat mode by placing a pet pad.
+
+### Turning East-West facing fences into a water pre-heaters
+
+Heating water in homes currently uses a MASSIVE 18% of the home's electricity usage, most of this energy being used to heat the water from cold to warm. One method to increase efficiency is to create a "water fence" between two homes that share an East-West fence section. The water preheater fence is built from a large clear double-pane rectangular glass or plastic box that is thin, less than 1/4 meter wide, and is lined with black half-circle solar collector tubes placed that rotates perpendicular to the ground about the length the tube, which we define as the a-axis, that creates a fence that you can't see through that pre-heats water that can be shared between one or more homes. These tubes only need to rotate about the a-axis, twice per day, which is the most energy-efficient method to rotate an object. The double-pane windows insulate the water with a vacuum seal so the unit can be used year-round. The higher the water fence the more hot water there is to be had. so larger water fences can be created to increase privacy for places in your yard where neighbors can uncomfortably see each other in their yards; which can be creepy even if your neighbor is cool.
 
 ---
 
