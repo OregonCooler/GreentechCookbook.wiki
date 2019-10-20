@@ -1,7 +1,3 @@
-# Research
-
-* [Engineering a Greener HVAC System](https://github.com/kabuki-starship/oregon-cooler/wiki/Engineering-a-Greener-HVAC-System)
-
 ## Knowledge
 
 * [Air Conditioning](https://github.com/kabuki-starship/oregon-cooler/wiki/Air-Conditioning)
