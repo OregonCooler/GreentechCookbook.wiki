@@ -24,6 +24,6 @@ Water has a density of 1000 kg/m^3. If you had a meter cubed of water it would w
 
 Distilled water will increase in pH when heated from the release of hydrogen ions.
 
-Water condensate is the opposite because of the lower the temperature of the water the higher the gas content, and this causes an increase in CO2 in the water, resulting in a higher concentration of water condensate and a pH of between 4-6[1].
+Water condensate is the opposite because of the lower the temperature of the water the higher the gas content, and this causes an increase in CO2 in the water, resulting in a higher concentration of water condensate and a pH of between 4-6[[2]].
 
-[1]: http://cleaverbrooks.com/external-links/The%20Basics%20of%20Boiler%20Water%20Chemistry%2010.19.16.pdf
+[2]: http://cleaverbrooks.com/external-links/The%20Basics%20of%20Boiler%20Water%20Chemistry%2010.19.16.pdf
